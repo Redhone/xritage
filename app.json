@@ -8,29 +8,43 @@
     "scheme": "XRITAGE",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
-    "permissions":["CAMERA"],
+    "permissions": [
+      "CAMERA"
+    ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need access to your camera to let you scan objects.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "permissions": [
+        "CAMERA",
+        "CAMERA"
+      ],
+      "bundleIdentifier": "com.radhblt.artlens"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/logo.png",
         "backgroundColor": "#ffffff"
       },
-      "permissions":["CAMERA"],
-      "edgeToEdgeEnabled": true
+      "permissions": [
+        "CAMERA"
+      ],
+      "edgeToEdgeEnabled": true,
+      "package": "com.radhblt.artlens"
     },
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/logo.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/logo.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
@@ -39,6 +53,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "5b13ae3e-7c68-4811-a62b-ae75eb88063e"
+      }
     }
   }
 }

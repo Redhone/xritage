@@ -20,7 +20,7 @@ export default function TabTwoScreen() {
         />
       }>
       <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">AR Experience Guide</ThemedText>
+        <ThemedText type="title">AR/VR Experience Guide</ThemedText>
       </ThemedView>
       
       <ThemedText style={styles.introText}>
@@ -145,7 +145,51 @@ export default function TabTwoScreen() {
           Pro Tip: For best results, use AR mode in a well-lit area and avoid reflective surfaces.
         </ThemedText>
       </ThemedView>
+      <ThemedView style={styles.sectionDivider} />
+      
+      <ThemedText style={styles.sectionHeader}>Virtual Reality (VR) Museum Tour</ThemedText>
+      <ThemedText style={styles.introText}>
+        Explore our museum building with simple gaze-based navigation
+      </ThemedText>
+
+      {/* VR Step 1: Entering VR */}
+      <Collapsible 
+        title="Step 1: Starting the VR Tour" 
+        icon="videocam-outline"
+      >
+        <ThemedText style={styles.stepDescription}>
+          To enter the VR museum:
+        </ThemedText>
+        <ThemedView style={styles.stepList}>
+          <ThemedText>- Click at VR tour in our home screen</ThemedText>
+          <ThemedText>- select which area you want to visit and click at view in app </ThemedText>
+          <ThemedText>- for better vr experience and using headsets or cardboard headsets open in chrome</ThemedText>
+        </ThemedView>
+      </Collapsible>
+
+      {/* VR Step 2: Gaze Navigation */}
+      <Collapsible 
+        title="Step 2: Moving with Gaze" 
+        icon="move-outline"
+      >
+        <Image
+          source={require('@/assets/images/vr-marker.png')}
+          style={styles.tutorialImage}
+          contentFit="contain"
+        />
+        <ThemedText style={styles.stepDescription}>
+          Navigate the museum with your gaze:
+        </ThemedText>
+        <ThemedView style={styles.stepList}>
+          <ThemedText>- Look at the circular markers to move or enter rooms</ThemedText>
+          <ThemedText>- Focus on a circle for 2 seconds to move there</ThemedText>
+          <ThemedText>- Explore different rooms by moving between markers</ThemedText>
+          <ThemedText>- each marker will take you to another room or you can use it to come back</ThemedText>
+          <ThemedText>- gazing at cubes will give you a note about where you are</ThemedText>
+        </ThemedView>
+      </Collapsible>
     </ParallaxScrollView>
+    
   );
 }
 
